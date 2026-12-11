@@ -206,8 +206,6 @@ await listener.remove();
 
 The `example-app/` folder is linked via `file:..` and provides an interactive shell for testing all plugin methods and live `insetsChanged` updates.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -225,6 +223,8 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-sheets`](https://github.com/Cap-go/capacitor-sheets) ([docs](https://capgo.app/docs/plugins/sheets/)) — Framework-agnostic swipeable bottom sheets, drawers, and dialogs for Capacitor apps. Pairs naturally with `capacitor-transitions` and `capacitor-native-navigation`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
