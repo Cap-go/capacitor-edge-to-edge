@@ -208,6 +208,24 @@ The `example-app/` folder is linked via `file:..` and provides an interactive sh
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Looking for a smaller, single-purpose plugin?
+
+If you only need one isolated capability from this plugin without the full feature set:
+
+- [`@capgo/capacitor-navigation-bar`](https://github.com/Cap-go/capacitor-navigation-bar) ([docs](https://capgo.app/docs/plugins/navigation-bar/)) — Focused alternative if you only need Android navigation bar background color and light/dark button styling. Simple Android-only plugin for navigation bar color (`setNavigationBarColor`/`getNavigationBarColor`) and immersive `hide()`/`show()` without edge-to-edge inset management.
+
+### Complementary Capgo plugins
+
+- [`@capgo/capacitor-home-indicator`](https://github.com/Cap-go/capacitor-home-indicator) ([docs](https://capgo.app/docs/plugins/home-indicator/)) — Hiding and showing the iOS bottom home indicator (`hide`/`show`/`isHidden`) for fullscreen immersive views. iOS counterpart to `capacitor-navigation-bar`'s Android `hide`/`show`, complementing `capacitor-edge-to-edge`.
+- [`@capgo/capacitor-native-navigation`](https://github.com/Cap-go/capacitor-native-navigation) ([docs](https://capgo.app/docs/plugins/native-navigation/)) — Native navbar, native tabbar, safe-area inset handling, and WebView snapshot transitions. Use when you want full native navigation chrome; use `capacitor-edge-to-edge` if you only need safe-area insets and bar styling with web navigation.
+- [`@capgo/capacitor-transitions`](https://github.com/Cap-go/capacitor-transitions) ([docs](https://capgo.app/docs/plugins/transitions/)) — Lightweight framework-agnostic iOS-style page transitions and edge swipe-back in web CSS/JS. Narrow web-only transition alternative if you don't need the native navbar/tabbar shell from `capacitor-native-navigation`.
+- [`@capgo/capacitor-sheets`](https://github.com/Cap-go/capacitor-sheets) ([docs](https://capgo.app/docs/plugins/sheets/)) — Framework-agnostic swipeable bottom sheets, drawers, and dialogs for Capacitor apps. Pairs naturally with `capacitor-transitions` and `capacitor-native-navigation`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`enable()`](#enable)

@@ -1,0 +1,18 @@
+{
+  "selfRepo": "Cap-go/capacitor-edge-to-edge",
+  "selfPlugin": "@capgo/capacitor-edge-to-edge",
+  "peers": [
+    {
+      "peerRepo": "Cap-go/capacitor-navigation-bar",
+      "peerBranch": "main",
+      "peerPlugin": "@capgo/capacitor-navigation-bar",
+      "role": "parent",
+      "sharedScope": [
+        "Android navigation bar color and icon contrast styling"
+      ],
+      "outOfScope": [],
+      "lastReviewedPeerSha": "138b30fe5e93910fa75f98481d1395ae8d675076",
+      "recordedAt": "2026-12-11T12:00:00.000Z"
+    }
+  ]
+}
