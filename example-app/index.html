@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="msapplication-tap-highlight" content="no" />
+    <title>@capgo/capacitor-edge-to-edge</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>@capgo/capacitor-edge-to-edge</h1>
+      <p class="lead">
+        Inspect safe-area insets, toggle Android 15/16 edge-to-edge margins, and style system bars.
+      </p>
+
+      <label for="bg-color">Background color (#RRGGBB or #AARRGGBB)</label>
+      <input id="bg-color" type="text" value="#0F172A" />
+
+      <div class="actions">
+        <button id="enable-btn">Enable</button>
+        <button id="disable-btn">Disable</button>
+        <button id="get-insets-btn">Get insets</button>
+        <button id="set-bg-btn">Set background</button>
+        <button id="status-light-btn">Status bar: light</button>
+        <button id="status-dark-btn">Status bar: dark</button>
+        <button id="nav-light-btn">Nav bar: light</button>
+        <button id="nav-dark-btn">Nav bar: dark</button>
+        <button id="get-version-btn">Get plugin version</button>
+      </div>
+
+      <pre id="plugin-output">Press a button to run an action.</pre>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
