@@ -4,7 +4,7 @@ import Capacitor
 
 @objc(EdgeToEdgePlugin)
 public class EdgeToEdgePlugin: CAPPlugin, CAPBridgedPlugin {
-    private let pluginVersion: String = "9.0.1"
+    private let pluginVersion: String = "9.0.2"
     public let identifier = "EdgeToEdgePlugin"
     public let jsName = "EdgeToEdge"
     public let pluginMethods: [CAPPluginMethod] = [
