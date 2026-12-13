@@ -221,7 +221,6 @@ If you only need one isolated capability from this plugin without the full featu
 - [`@capgo/capacitor-native-navigation`](https://github.com/Cap-go/capacitor-native-navigation) ([docs](https://capgo.app/docs/plugins/native-navigation/)) — Native navbar, native tabbar, safe-area inset handling, and WebView snapshot transitions. Use when you want full native navigation chrome; use `capacitor-edge-to-edge` if you only need safe-area insets and bar styling with web navigation.
 - [`@capgo/capacitor-transitions`](https://github.com/Cap-go/capacitor-transitions) ([docs](https://capgo.app/docs/plugins/transitions/)) — Lightweight framework-agnostic iOS-style page transitions and edge swipe-back in web CSS/JS. Narrow web-only transition alternative if you don't need the native navbar/tabbar shell from `capacitor-native-navigation`.
 - [`@capgo/capacitor-sheets`](https://github.com/Cap-go/capacitor-sheets) ([docs](https://capgo.app/docs/plugins/sheets/)) — Framework-agnostic swipeable bottom sheets, drawers, and dialogs for Capacitor apps. Pairs naturally with `capacitor-transitions` and `capacitor-native-navigation`.
-
 <!-- capgo-related-plugins:end -->
 
 ## API
